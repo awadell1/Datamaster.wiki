@@ -1,2 +1,2 @@
 # Overall File Structure #
-[[MOTEC_Logfile.png]]
+[[img/MOTEC_Logfile.png]]
