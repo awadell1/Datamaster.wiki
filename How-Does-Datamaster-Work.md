@@ -6,12 +6,11 @@ The overall goal of Datamaster is to enable the user to quickly analyze large nu
 4. The Exported *.MAT file is saved to the Datastore Folder and an entry is added to Master Directory
 
 # MoTeC Log File Structure #
-![Diagram showing structure of a MoTeC Log file](img/MOTEC_Logfile.png)
-
 Each MoTeC Log File is made up of two separate files: 
 * LD: Stores the channel data that was logged
 * LDX: Stores log file maths, details and inserted or modified beacons
 
+![Diagram showing structure of a MoTeC Log file](img/MOTEC_Logfile.png)
 
 ## Structure of the *.LD File ##
 At present the underlying structure of the *.LD file is unknown, however some information is suspected:
