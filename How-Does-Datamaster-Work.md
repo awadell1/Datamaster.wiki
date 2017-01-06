@@ -7,6 +7,7 @@ The overall goal of Datamaster is to enable the user to quickly analyze large nu
 
 # MoTeC Log File Structure #
 ![Diagram showing structure of a MoTeC Log file](img/MOTEC_Logfile.png)
+
 Each MoTeC Log File is made up of two separate files: 
 * LD: Stores the channel data that was logged
 * LDX: Stores log file maths, details and inserted or modified beacons
