@@ -1,4 +1,3 @@
-# Welcome to the Datamaster wiki! #
 The Datamaster wiki is currently underdevelopment (Read Not Finished) so not all relevant topics are covered/complete. Once complete the intent of this wiki is to serve as the go to guide for using, understanding and expanding the capabilities of Datamaster.
 
 ## Missing/ Incorrect Topic ##
