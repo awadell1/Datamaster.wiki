@@ -22,7 +22,7 @@ At present the underlying structure of the *.LD file is unknown, however some in
 * Channel Data appears to be encoded into some other format
 
 ## Structure of the *.LDX File ##
-The LDX file is a XML file used to store log file maths, details and inserted or modified beacons. As shown below in a sample file (Some fields have been removed).
+The LDX file is an XML file used to store log file maths, details and inserted or modified beacons. As shown below in a sample file (Some fields have been removed).
 
 ```xml
 <?xml version="1.0"?>
