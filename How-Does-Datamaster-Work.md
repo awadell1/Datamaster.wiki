@@ -35,9 +35,20 @@ The LDX file is an XML file used to store log file maths, details and inserted o
    <String Id="Vehicle Id" Value="ARG15"/>
    <DateTime Id="Log Date" Value="22/12/2016"/>
    <DateTime Id="Log Time" Value="16:41:36"/>
+   <Numeric Id="Fuel Tank Capacity" Value="7.6" Unit="l" DPS="1"/>
   </Details>
  </Layers>
 </LDXFile>
 ```
+At present DataReporter only extracts the data stored inside the `<Detail>` block, however it is not unfeasible that information contained in other blocks also be extracted. At present there does not appear to be a need and thus it has not been pursued.
 
-# Overall File Structure #
+# Datasource Structure #
+![Diagram showing the structure of a Datasource](img/Datamaster_Datasource.png)
+
+Each datasource (The Datamaster equivalent to MoTeC's Log File) also consists of two parts:
+* A MAT File that stores the channel data
+* SQLite Database used to store details and a list of logged channeled
+
+## MAT File ##
+
+## Master Directory: SQLite Database ##
