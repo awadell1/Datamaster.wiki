@@ -28,7 +28,7 @@ ds = dm.getDatasource('Venue', 'Groton')
 To see a list of Details Fields that can be searched for use:
 ```matlab
 dm = Datamaster;
-dm.allLogged('Details')
+dm.allLogged('detail')
 ```
 
 ## Search By Channel ##
