@@ -44,3 +44,19 @@ end
 # Output Arguments #
 `mapReduce` will return the one or more arguments (`[R1, R2, ...]`) returned by `reduceFun` exactly.
 
+# Using `mapReduce` #
+![Diagram of how mapReduce Operates](img/MapReduce.png)
+
+The `mapReduce` method implements a common strategy for processing Big Data ([See Wikipedia](https://en.wikipedia.org/wiki/MapReduce)) with a focus on streamlining the process of scaling a function from being able to analyze a single datasource to analyzing thousands. In principle any function that can be applied to a single datasource can be quickly applied to thousands using `mapReduce`, once even a crude `reduceFun` has been created. 
+
+The `mapReduce` function forms the backbone of most of the built in methods for processing datasource and as such contains a few additional features:
+
+* Automatically clears data loaded into memory from a datasource to prevent out of memory errors
+* Implements an efficient progress bar to notify the user of the progress (or lack of progress) made by the `mapFun`.
+
+# Examples #
+
+# Total Drive Time #
+This example shows how to use `mapReduce` to determine the total amount of time an engine has spent at speeds above 2000 RPM. This could be used to estimate the total non-idle run time of an engine.
+
+For this example the entire datastore will be examined but a subset could also be looked at (See [[getDatasource]]) 
