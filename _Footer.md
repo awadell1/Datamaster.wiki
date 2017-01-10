@@ -1,0 +1,1 @@
+[&copy;2016 Alexius Wadell](https://github.com/awadell1/Datamaster/blob/master/LICENSE)
