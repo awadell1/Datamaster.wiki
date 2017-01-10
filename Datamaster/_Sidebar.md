@@ -1,1 +1,2 @@
 [[Datamaster]]
+[[getEntry]]
