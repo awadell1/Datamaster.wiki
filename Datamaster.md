@@ -3,10 +3,10 @@
 
 
 # Related Classes #
-|	Class 						|							Description										|
-|-------------------------------|---------------------------------------------------------------------------|
-| `DataReporter`				| Used to import MoTeC Log files stored on Google Drive into the datastore 	|
-| `datasource`					| Used for accessing channel data and detail fields stored in a datasource 	|
+|	Class 		|							Description									   |
+|---------------|--------------------------------------------------------------------------|
+| `DataReporter`| Used to import MoTeC Log files stored on Google Drive into the datastore |
+| `datasource`	| Used for accessing channel data and detail fields stored in a datasource |
 
 
 
@@ -19,4 +19,3 @@
 | `Datamaster.getConfigSetting`	| Function for extracting settings from configuration files 			|
 | [[getDatasource]]				| Returns datasources from the datastore meeting the search criteria 	|
 | `getEntry`					| Returns entries in the master directory of datasource matching the search criteria |
-|
