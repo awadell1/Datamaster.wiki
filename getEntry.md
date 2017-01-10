@@ -14,14 +14,15 @@
 
 # Output Arguments #
 `entry` is an array of structures with the following fields
-| Field Name 	|	Discription																																	|
+
+| Field Name 	|Discription																																	|
 |---------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
 | Index  		| The id of the datasource in the Master Directory table of the SQLite Database																	|
 | OriginHash	| The combinded MD5 Hash of the LDX and LD log files used to create the datasource. The two hashes are concated as such: [LD Hash, LDX Hash] 	|
-|FinalHash 		| The SHA256 hash of the datasource's MAT file 																									|
-|Channel 		| A cell array of all of the channels logged in the datasource 																					|
+| FinalHash 	| The SHA256 hash of the datasource's MAT file 																									|
+| Channel 		| A cell array of all of the channels logged in the datasource 																					|
 | Detail 		| Empty. Filled by datasource.getDetail when called internally																					|
-|Datetime 		| When the logged engine data was taken 																										|
+| Datetime 		| When the logged engine data was taken 																										|
 
 # See Also #
 See [[getDatasource]] for possiable Name-Value pairs 
