@@ -14,7 +14,7 @@
 # Method Summary #
 | 	Method 						|							Description 								|
 |-------------------------------|-----------------------------------------------------------------------|
-| `Datamaster.colormap` 		| Custom colormaps design explicitly for use with Datamaster plots		|
+| `Datamaster.colormap` 		| Custom colormaps designed for use with Datamaster plots				|
 | `Datamaster.getPath`			| Returns the path to the Datamaster source code folder					|
 | `Datamaster.getConfigSetting`	| Function for extracting settings from configuration files 			|
 | [[getDatasource]]				| Returns datasources from the datastore meeting the search criteria 	|
