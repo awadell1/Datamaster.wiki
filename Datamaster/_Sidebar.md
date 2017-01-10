@@ -1,3 +1,2 @@
-[[Datamaster]]
-***
-[[getEntry]]
+* [[Datamaster]]
+* [[getEntry]]
