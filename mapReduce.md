@@ -108,7 +108,7 @@ end
 Now use `mapReduce` to process all of the collected datasources
 
 ```matlab
-totalDriveTime = ds.mapReduce(MapDriveTimeFun, ReduceDriveTimeFun, 'Engine_RPM')
+totalDriveTime = ds.mapReduce(@MapDriveTimeFun, @sReduceDriveTimeFun, 'Engine_RPM')
 ```
 
 ## Putting it all together ##
