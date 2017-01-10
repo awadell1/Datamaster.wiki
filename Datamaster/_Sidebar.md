@@ -1,2 +1,2 @@
 * [[Datamaster]]
-* [[getEntry]]
+    * [[getEntry]]
