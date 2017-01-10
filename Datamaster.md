@@ -17,5 +17,5 @@
 | [`Datamaster.colormap`](colormap) | Custom colormaps designed for use with Datamaster plots								|
 | [`Datamaster.getPath`](getPath)	| Returns the path to the Datamaster source code folder									|
 | `Datamaster.getConfigSetting`		| Function for extracting settings from configuration files 							|
-| [`getDatasource`](getDatasource)	| Returns datasources from the datastore meeting the search criteria 					|
-| [`getEntry`](getEntry)			| Returns entries in the master directory of datasource matching the search criteria 	|
+| [`dm.getDatasource`](getDatasource)	| Returns datasources from the datastore meeting the search criteria 					|
+| [`dm.getEntry`](getEntry)			| Returns entries in the master directory of datasource matching the search criteria 	|
