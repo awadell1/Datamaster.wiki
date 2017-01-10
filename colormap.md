@@ -2,8 +2,7 @@
 `Datamaster.colormap(map)`
 
 # Description #
-
-`Datamaster.colormap(map)` Sets the current colormap of the current figure to the colormap specified by `map`. The colormap will effect all axes of the current figure.
+`Datamaster.colormap(map)` Sets the current colormap of the current figure to the colormap specified by `map`. The colormap will effect all axes of the current figure. The custom colormaps are readable in color or grayscale and are color blind friendly.
 
 # Custom Colormaps #
 | Colormap Name | 	Color Scale					|
