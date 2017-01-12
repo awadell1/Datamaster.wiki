@@ -9,6 +9,7 @@
 ` ds.Sync ` Re-samples all loaded channels of the datasource (`ds`) to have the sample sampling rate using linear interpolation.
 
 ` ds.Sync(syncType) ` Changes what sampling rate is used when re-sampling the loaded channels:
+
 | syncType 	| Description 																				|
 |-----------|-------------------------------------------------------------------------------------------|
 | `fast`	| (default) Selects the highest sampling rate (Shortest Period) used by loaded channels	|	
@@ -32,6 +33,7 @@ ds.getChannel('Engine_RPM').Value ./ ds.getChannel('Engine_Torque').Value
 ```
 
 By using `ds.Sync` all loaded channels (See [`ds.loadChannel`](loadChannel)) will be linearly re-sampled so that all channels have the same number of samples. The re-sampling process will have the following effect on the logged data:
+
 | Sample Rate 							| 								Effect 																	|
 |---------------------------------------|-------------------------------------------------------------------------------------------------------|
 | Equal to New Sampling Rate 			| No Effect 																							|
