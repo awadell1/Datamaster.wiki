@@ -7,6 +7,7 @@
 	* [[getDetail]]
 	* [[getEntry]]
 	* [[getChannel]]
+	* [[loadChannel]]
 	* [[openInMoTeC]]
 * Analysis Methods
 	* [[Histogram]]
