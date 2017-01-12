@@ -8,11 +8,11 @@
 # Description #
 ` ds.Sync ` Re-samples all loaded channels of the datasource (`ds`) to have the sample sampling rate using linear interpolation.
 
-` ds.Sync(syncType) ` Changes what sampling rate is used when re-sampling the loaded channels:
+` ds.Sync(syncType) ` Changes what sampling rate is used when re-sampling the loaded channels (defaults to `fast`)
 
 | syncType 	| Description 																				|
 |-----------|-------------------------------------------------------------------------------------------|
-| `fast`	| (default) Selects the highest sampling rate (Shortest Period) used by loaded channels	|	
+| `fast`	| Selects the highest sampling rate (Shortest Period) used by loaded channels	|	
 | `slow`	| Selects the lowest sampling rate (Longest Period) used by loaded channels				|
 | `cheap`	| Selects the sampling rate used by the largest number of loaded channels					|
 
