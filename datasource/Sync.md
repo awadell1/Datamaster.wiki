@@ -10,11 +10,11 @@
 
 ` ds.Sync(syncType) ` Changes what sampling rate is used when re-sampling the loaded channels (defaults to `fast`)
 
-| syncType 	| Description 																				|
-|-----------|-------------------------------------------------------------------------------------------|
+| syncType 	| Description 																	|
+|-----------|-------------------------------------------------------------------------------|
 | `fast`	| Selects the highest sampling rate (Shortest Period) used by loaded channels	|	
-| `slow`	| Selects the lowest sampling rate (Longest Period) used by loaded channels				|
-| `cheap`	| Selects the sampling rate used by the largest number of loaded channels					|
+| `slow`	| Selects the lowest sampling rate (Longest Period) used by loaded channels		|
+| `cheap`	| Selects the sampling rate used by the largest number of loaded channels		|
 
 `timeNew = ds.Sync(__)` Returns a time vector showing the sampling time in seconds for all loaded channels using the new sampling rate
 
