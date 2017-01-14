@@ -6,5 +6,5 @@
 	* [Troubleshooting Guide](Troubleshooting-Guide)
 * Documentation
 	* [Datamaster](Datamaster)
-	* [[datasource]]
-	* [[DataReporter]]
+	* [datasource](datasource)
+	* [DataReporter](DataReporter)
