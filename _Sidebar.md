@@ -5,6 +5,6 @@
 	* [How does Datamaster Work?](How-Dows-Datamaster-Work)
 	* [Troubleshooting Guide](Troubleshooting-Guide)
 * Documentation
-	* [Datamaster](Datamaster/Datamaster)
+	* [Datamaster](Datamaster)
 	* [[datasource]]
 	* [[DataReporter]]
