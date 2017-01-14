@@ -7,3 +7,5 @@
 	* [[getConfigSetting]]
 	* [[getPath]]
 	* [[colormap]]
+
+[Datamaster Wiki](Welcome-to-the-Datamaster-wiki!)
