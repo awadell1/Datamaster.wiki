@@ -13,11 +13,16 @@ Required channels can be passed as using a single string (For one channel) or a 
 
 # Input Arguments #
 ## `mapFun` ##
-Function handle to map function. `mapFun` receives a single datasource from the input set `ds` and returns one or more results. 
+Function handle to map function. `mapFun` receives a single datasource from the input set `ds` and returns one or more results.
+
+Note: For better performance load all required channels at the start using [`loadChannel`](loadChannel)
 
 An example template for a map function is
 ```matlab
 function [R1, R2] = mapFun(ds)
+
+%Load all channels need for analysis using loadChannel
+ds.loadChannel(RequiredChannels);
 
 %Do some calculations on the supplied datasource 
 R1 = SomeFunction(Channel Data from ds);
