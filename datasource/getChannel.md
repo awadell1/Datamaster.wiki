@@ -40,3 +40,12 @@ By default `ds.getChannel` applies no filter to the channel data, however filter
 | `none`	| No filter is applied	||
 | `median`  | Replaces values with the median of the surrounding values | [medfilt1](https://www.mathworks.com/help/signal/ref/medfilt1.html)	|
 | `hampel`	| Replaces values with the median of the surrounding values, if the value is more than 3 standard deviations away from the median  | [hampel](https://www.mathworks.com/help/signal/ref/hampel.html) |
+
+# Channel Structure #
+Each Channel structure contains the following fields:
+
+| Field | Description 																	|
+|-------|-------------------------------------------------------------------------------|
+| Value | Numerical array of sensor readings recorded by the data logger 				|
+| Time 	| Time in seconds since the start of logging when each sensor reading was taken	|
+| Unit 	| Units used for the values stored in Value 									|
