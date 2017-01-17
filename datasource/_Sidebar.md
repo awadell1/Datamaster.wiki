@@ -5,19 +5,18 @@
 
 ***
 
-* Methods
-	* [[mapReduce]]
-	* [[getChannel]]
-	* [[Sync]]
-	* [[getEntry]]
+* Access Methods
 	* [[getDetail]]
+	* [[getChannel]]
+	* [[getEntry]]
+* Helper Methods
+	* [[mapReduce]]
+	* [[Sync]]
 	* [[loadChannel]]
-	* [[openInMoTeC]]
 	* [[clearData]]
-* Analysis Methods
+	* [[openInMoTeC]]
+* Graphing Methods
 	* [[Histogram]]
 	* [[Histogram2]]
-	* [[CDF2]]
 	* [[TimePlot]]
-	* [[driveTime]]
 
