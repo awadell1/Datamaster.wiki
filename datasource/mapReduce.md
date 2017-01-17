@@ -9,7 +9,7 @@ Applies `mapFun` to each datasource contained in `ds` and then applies `reduceFu
 
 ***
 ` [R1, R2, ..] = ds.mapReduce(___, channels) `
-Required channels can be passed as using a single string (For one channel) or a cell array of strings (for multiple channels). `mapReduce` will then only process the datasources in `ds` with all of the required channels.
+Required channels can be passed as using a single string (For one channel) or a cell array of strings (for multiple channels). `mapReduce` will then only process the datasources in `ds` with all of the required channels. Additionally `mapReduce` will handle loading all of the listed channels using [`loadChannel`](loadChannel). 
 
 # Input Arguments #
 ## `mapFun` ##
