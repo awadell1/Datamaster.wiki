@@ -11,7 +11,7 @@ The datasource returned by `ds = dm.getDatasource` preload the channel data from
 
 Additionally when using `loadChannel` it is advisable to load all channels at once rather than load them one at a time. As loading channel data all at once will be on average 2.17 times faster than loading channels one by one, as demonstrated by the following script:
 
-```matlab
+```MATLAB
 %Grab a datasource
 dm = Datamaster;
 ds = dm.getDatasource('limit', 1);

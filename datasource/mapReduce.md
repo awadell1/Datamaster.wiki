@@ -122,7 +122,7 @@ totalDriveTime = ds.mapReduce(@MapDriveTimeFun, @sReduceDriveTimeFun, 'Engine_RP
 ## Putting it all together ##
 Remember as this is a script the inline functions have to come after everything else
 
-```matlab
+```MATLAB
 dm = Datamaster;
 ds = dm.getDatasource;
 

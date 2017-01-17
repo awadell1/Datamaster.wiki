@@ -53,7 +53,7 @@ ds.Histogram('G_Force_Long',...		%The channel name used to log longitudinal acce
 ```
 
 ## Full Script ##
-```matlab
+```MATLAB
 dm = Datamaster;
 
 %Get Datasource that occurred during the competition (May 10-15th 2016)
