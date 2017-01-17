@@ -24,6 +24,9 @@ function [R1, R2] = mapFun(ds)
 %Load all channels need for analysis using loadChannel
 ds.loadChannel(RequiredChannels);
 
+%Synchronize Sampling Rates using Sync
+ds.Sync;
+
 %Do some calculations on the supplied datasource 
 R1 = SomeFunction(Channel Data from ds);
 R2 = SomeOtherFunction(Channel Data from ds);

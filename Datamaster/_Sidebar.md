@@ -3,6 +3,7 @@
 * Methods
 	* [[getDatasource]]
 	* [[getEntry]]
+	* [[allLogged]]
 * Static Methods
 	* [[getConfigSetting]]
 	* [[getPath]]
