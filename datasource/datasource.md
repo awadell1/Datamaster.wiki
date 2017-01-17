@@ -1,4 +1,3 @@
-# Description #
 The `datasource` object is used to access information logged in individual log files or run analysis on datasource arrays. Access to the information stored in each datasource is provided via several access methods:
 
 ## Access Methods ##
