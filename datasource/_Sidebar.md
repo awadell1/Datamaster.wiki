@@ -2,7 +2,6 @@
 * [Datamaster](Datamaster)
 * [**datasource**](datasource)
 * [DataReporter](DataReporter)
-
 ***
 
 * Methods
