@@ -1,4 +1,9 @@
-[[Datamaster]]
+[Datamaster Wiki](Welcome-to-the-Datamaster-wiki!)
+* [**Datamaster**](Datamaster)
+* [datasource](datasource)
+* [DataReporter](DataReporter)
+
+***
 
 * Methods
 	* [[getDatasource]]
@@ -8,5 +13,3 @@
 	* [[getConfigSetting]]
 	* [[getPath]]
 	* [[colormap]]
-
-[Datamaster Wiki](Welcome-to-the-Datamaster-wiki!)
