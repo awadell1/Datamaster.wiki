@@ -1,7 +1,7 @@
 # Syntax #
 `ds.Histogram(ChannelName, [minValue, maxValue])`
 
-`ds.Histogram(__, Name, Value, Name2, Value2, ...)`
+`ds.Histogram(__, Name, Value)`
 
 # Description #
 `ds.Histogram(ChannelName, [minValue, maxValue])` creates a histogram plot of the values logged under `ChannelName` in the supplied datasources between the `minValue` and `maxValue`. 
@@ -49,7 +49,7 @@ Using [`dm.allLogged`](allLogged), we find that the channel for longitudinal acc
 ```matlab
 figure 								%Create a new figure for plotting
 ds.Histogram('G_Force_Long',...		%The channel name used to log longitudinal acceleration
-			 [-2, 2], 'unit', 'G')	%We expect longitudinal acceleration to be less than 4G
+			 [-2, 2], 'unit', 'G')	%We expect longitudinal acceleration to be less than 2G
 ```
 
 ## Full Script ##
@@ -61,5 +61,5 @@ ds = dm.getDatasource('StartDate', '2016-05-10', 'EndDate', '2016-05-15');
 
 figure 								%Create a new figure for plotting
 ds.Histogram('G_Force_Long',...		%The channel name used to log longitudinal acceleration
-			 [-2, 2], 'unit', 'G')	%We expect longitudinal acceleration to be less than 2G
+			 [-2, 2], 'unit', 'G');	%We expect longitudinal acceleration to be less than 2G
 ```
