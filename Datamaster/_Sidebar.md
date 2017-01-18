@@ -5,7 +5,7 @@
 
 ***
 
-* Methods
+* Access Methods
 	* [[getDatasource]]
 	* [[getEntry]]
 	* [[allLogged]]
