@@ -6,7 +6,7 @@
 |	Class 		|							Description									   |
 |---------------|--------------------------------------------------------------------------|
 | `DataReporter`| Used to import MoTeC Log files stored on Google Drive into the datastore |
-| `datasource`	| Used for accessing channel data and detail fields stored in a datasource |
+| [`datasource`](Datasource)	| Used for accessing channel data and detail fields stored in a datasource |
 
 
 
