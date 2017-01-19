@@ -14,7 +14,7 @@ Before `DataReporter` can be used the following must first occur:
 	* `datastore_path` from step 5
 
 ## Additional Suggestions ##
-Importing MoTeC Log files can take a significant amount of time to run (~1000 files/hr), but once done checking for new files via [`dr.RefreshDatastore](RefreshDatastore) takes minutes (~1000/min). Additionally once imported Datamaster can quickly process hundreds of datasource with minimal effort. Given the large amount of time required for the initial export, it is recommended that the Datastore and Master Directory be stored on a networked drive so multiple users can access the Datastore without personally running an import.
+Importing MoTeC Log files can take a significant amount of time to run (~1000 files/hr), but once done checking for new files via `dr.RefreshDatastore` takes minutes (~1000/min). Additionally once imported Datamaster can quickly process hundreds of datasource with minimal effort. Given the large amount of time required for the initial export, it is recommended that the Datastore and Master Directory be stored on a networked drive so multiple users can access the Datastore without personally running an import.
 
 Additionally, by maintaining a shared version of the Datastore that is updated by a single (or limited number of) users, most user can be spared having to set up `DataReporter`.
 
