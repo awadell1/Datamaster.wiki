@@ -11,6 +11,7 @@
 
 # Access Methods #
 Access methods are used to get information stored in the Master Directory
+
 | 	Method 											|							Description 												|
 |---------------------------------------------------|---------------------------------------------------------------------------------------|
 | [`dm.getDatasource`](getDatasource)				| Returns datasources from the datastore meeting the search criteria 					|
@@ -19,6 +20,7 @@ Access methods are used to get information stored in the Master Directory
 
 # Static Methods #
 Static Methods are used to get information about Datamaster
+
 | 	Method 											|							Description 												|
 |---------------------------------------------------|---------------------------------------------------------------------------------------|
 | [`Datamaster.colormap`](colormap) 				| Custom colormaps designed for use with Datamaster plots								|
