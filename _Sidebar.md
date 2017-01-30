@@ -2,7 +2,8 @@
 
 * Getting Started
 	* [Getting Data from Datamaster](Getting-Data-from-Datamaster)
-	* [How does Datamaster Work?](How-Dows-Datamaster-Work)
+	* [How does Datamaster Work?](How-Does-Datamaster-Work)
+	* [Datamaster Tutorials](DatamasterTutorials)
 	* [Troubleshooting Guide](Troubleshooting-Guide)
 * Documentation
 	* [Datamaster](Datamaster)
