@@ -105,7 +105,7 @@ Additionally, by recording brake system parameters in the Log File Details (ie: 
 
 # Complete Code #
 
-```MATLAB
+```matlab
 function BrakeBias
     %Connect to Datamaster
     dm = Datamaster;
