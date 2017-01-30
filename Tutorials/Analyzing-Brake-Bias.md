@@ -11,10 +11,8 @@ Using [`dm.allLogged`](allLogged) we found the following relevant channel names:
 
 | Channel Name 			| Description 												|
 |-----------------------|-----------------------------------------------------------|
-| `Brake_Pressure_Front`| Measured the pressure of the front brake caliper system 	|
-| `Brake_Pressure_Rear` | Measured the pressure of the rear brake caliper system 	|
-| `Brake_Pad_Temp_FL`	| Measures the temperature of the front left brake pad 		|
-| `Brake_Pad_Temp_RL`	| Measures the temperature of the rear left brake pad 		|
+| `Brake_Pressure_Front`| Measured the pressure of the front brake caliper system   |
+| `Brake_Pressure_Rear` | Measured the pressure of the rear brake caliper system    |
 
 ```matlab
 function [brakeBias, BiasVsFront, duration] = mapFun(ds)
