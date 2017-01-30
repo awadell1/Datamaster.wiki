@@ -116,7 +116,7 @@ function BrakeBias
     PressEdges = linspace(0, 4e3, 200);
     
     %% Define the Map and Reduce Functions
-    function [brakeBiasBin, BiasVsFrontBin, duration] = mapFun(ds)
+    function [brakeBias, BiasVsFront, duration] = mapFun(ds)
         %Load the required channels and synchronize their sampling rates
         ds.loadChannel({'Brake_Pressure_Front', 'Brake_Pressure_Rear'});
         ds.Sync;
@@ -130,21 +130,21 @@ function BrakeBias
         brakeBiasCalc = 100 * frontPress ./ (frontPress + rearPress);
         
         %Bin brakeBias
-        brakeBiasBin = histcounts(brakeBiasCalc, BiasEdges);
+        brakeBias = histcounts(brakeBiasCalc, BiasEdges);
         
         % Brake Bias vs Front Brake Pressure
-        BiasVsFrontBin = histcounts2(frontPress, brakeBiasCalc, PressEdges, BiasEdges);
+        BiasVsFront = histcounts2(frontPress, brakeBiasCalc, PressEdges, BiasEdges);
         
         %Record the total logged duration
         duration =  ds.getChannel('Brake_Pressure_Front').Time(end);
     end
     
-    function [brakeBias, BiasVsFront, duration] = reduceFun(brakeBiasBin, BiasVsFrontBin, duration)
+    function [brakeBias, BiasVsFront, duration] = reduceFun(brakeBias, BiasVsFront, duration)
         %Reducing Brake Bias Histogram
-        brakeBias = sum(cell2mat(brakeBiasBin));
+        brakeBias = sum(cell2mat(brakeBias));
         
         % Reducing Brake Bias vs Front Brake Pressure
-        BiasVsFront = sum(cat(3, BiasVsFrontBin{:}),3);
+        BiasVsFront = sum(cat(3, BiasVsFront{:}),3);
         
         % Compute total logged duration
         duration = sum([duration{:}]);
