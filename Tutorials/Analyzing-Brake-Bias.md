@@ -1,4 +1,3 @@
-# Brake Bias #
 Brake Bias is the distribution of pressure in the braking system between the front and rear break calipers. For our purposes we will define the brake bias as:
 
 ![Definition of Brake Bias](img/BrakeBias.png)
