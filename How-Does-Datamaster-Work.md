@@ -1,4 +1,4 @@
-The overall goal of Datamaster is to enable the user to quickly analyze large numbers of log files using MATLAB. However as the file format used by MoTeC is closed source, the information stored within the log files must first be converted into a format that MATLAB/ Datamaster can access. The conversion process in handled by the DataReporter object and consists of the following steps:
+The overall goal of Datamaster is to enable the user to quickly analyze large numbers of log files using MATLAB. However, as the file format used by MoTeC is closed source, the information stored in the log files must first be converted into a format that MATLAB/ Datamaster can access. The conversion process in handled by the DataReporter object and consists of the following steps:
 
 1. The Google Drive is scanned for new MoTeC Log files which are then downloaded to the local machine
 2. Using MoTeC i2Pro the Log files are opened and exported to a temporary *.MAT File
@@ -13,7 +13,7 @@ Each MoTeC Log File is made up of two separate files:
 ![Diagram showing structure of a MoTeC Log file](img/MOTEC_Logfile.png)
 
 ## Structure of the *.LD File ##
-At present the underlying structure of the *.LD file is unknown, however some information is suspected:
+At present the underlying structure of the *.LD file is unknown, however, some information is suspected:
 * The LD file is approximately half the size of the exported MAT file suggesting:
 	* The LD file resembles the exported MAT file but uses single point precision (MATLAB uses double by default)
 	* The LD file records the sampling rate instead of a time vector containing the time of each sample
